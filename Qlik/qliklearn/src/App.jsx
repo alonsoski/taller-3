@@ -19,7 +19,7 @@ function crearApp() {
 function test() {
   fetch("http://localhost:5000/test", {
     method: "GET",
-    headers: { "Content-Type": "application/json" }, 
+    headers: { "Content-Type": "application/json" },
   })
     .then(res => res.json())
     .then(data => {
@@ -31,8 +31,8 @@ function test() {
 function App() {
   const tenant = "zgijfvpbdwqe1ug";
   const appId = "ff8b6d6f-b8df-44b2-a7de-f020f2fc9764";
-  const objId = "ZRpKP";
-
+  const objId1 = "ZRpKP";
+  const objId = "VxrBVZ";
   return (
     <div>
       <button
@@ -46,7 +46,7 @@ function App() {
         Crear nueva App en Qlik
       </button>
 
-      <div style={{ width: "600px", height: "600px" }}>
+      <div style={{ width: "1200px", height: "600px" }}>
         <qlik-embed
           ui="analytics/chart"
           app-id={appId}
